@@ -8,7 +8,7 @@
     {
       "name": "meridian",
       "source": "./plugins/meridian",
-      "description": "Ask about your Meridian dashboard, projects, work items, sprints, requirements, risks, milestones, change requests, status reports, stakeholders, retrospectives and timesheets, and log time, run your timer, update work items or save status reports, through the hosted Meridian MCP server. Sign in with your Meridian account on first connect.",
+      "description": "Ask about your Meridian dashboard, projects, work items, cycles, requirements, risks, milestones, change requests, status reports, stakeholders, retrospectives and timesheets, and log time, run your timer, update work items or save status reports, through the hosted Meridian MCP server. Sign in with your Meridian account on first connect.",
       "category": "productivity",
       "homepage": "https://www.meridian4pm.com/mcp-server",
       "tags": [
